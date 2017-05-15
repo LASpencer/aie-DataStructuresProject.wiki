@@ -1,4 +1,5 @@
 # Array
+`template <typename T> class Array`
 
 A templated class for dynamically allocated arrays
 
