@@ -13,4 +13,6 @@ A templated class for dynamically allocated arrays
 |**m_capacity**|private| size_t| Number of elements allocated for on heap|
 
 ## Member Functions
-
+|Name|Description|
+|---|---|
+|||
