@@ -16,4 +16,14 @@ A templated class for dynamically allocated arrays
 ## Member Functions
 |Name|Description|
 |---|---|
-|||
+|operator[]|Get reference to element |
+|size|Returns number of elements in array|
+|capacity|Returns number of elements memory is allocated for|
+|empty|Tests whether array has no elements|
+|reserve|Allocates more memory|
+|shrink_to_fit|Free unused memory|
+|clear|Remove all elements from array|
+|insert|Insert element before given index|
+|erase|Remove element at given index|
+|push_back|Insert element at end of array|
+|pop_back|Remove element from end of array|
