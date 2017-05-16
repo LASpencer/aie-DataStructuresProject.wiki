@@ -23,6 +23,7 @@ A templated class for dynamically allocated arrays
 |---|---|
 |[[(constructor)|ArrayCtor]]| Create an Array |
 |(destructor)|Destroy array|
+|[[operator=|ArrayCopyAssignment]]|Copy assignment operator|
 |[[operator[]|ArraySubscript]]|Get reference to element |
 |operator==,!=| Tests if Arrays have same elements|
 |size|Returns number of elements in array|
