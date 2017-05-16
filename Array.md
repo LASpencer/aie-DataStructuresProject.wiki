@@ -35,4 +35,4 @@ A templated class for dynamically allocated arrays
 |[[insert|ArrayInsert]]|Insert element before given index|
 |erase|Remove element at given index|
 |push_back|Insert element at end of array|
-|pop_back|Removes element from end of array and returns it|
+|[[pop_back|ArrayPop]]|Removes element from end of array and returns it|
