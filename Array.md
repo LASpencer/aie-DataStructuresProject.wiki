@@ -16,7 +16,7 @@ A templated class for dynamically allocated arrays
 ## Constants
 |Name|Type|Description|
 |---|---|---|
-|**DEF_CAPACITY size_t| Minimum capacity of new array|
+|**DEF_CAPACITY**| size_t| Minimum capacity of new array|
 
 ## Member Functions
 |Name|Description|
