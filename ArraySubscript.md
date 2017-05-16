@@ -1,4 +1,4 @@
-#Array::operator[]
+# Array::operator[]
 1. `T& operator[](size_t pos)`
 2. `const T& operator[](size_t pos) const`
 ***
