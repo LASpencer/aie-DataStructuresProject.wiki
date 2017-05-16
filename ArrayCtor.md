@@ -4,6 +4,7 @@
 3. `Array(std::initializer_list<T> list)`
 4. `Array(const Array<T>& other)`
 
+---
 1. Default constructor
 2. Constructs an array of _count_ elements, each a copy of _value_
 3. Constructs an array containing elements copied from _list_
