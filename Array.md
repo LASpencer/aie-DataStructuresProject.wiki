@@ -13,17 +13,25 @@ A templated class for dynamically allocated arrays
 | **m_size** | private | size_t| Number of elements stored in array|
 |**m_capacity**|private| size_t| Number of elements allocated for on heap|
 
+## Constants
+|Name|Type|Description|
+|---|---|---|
+|**DEF_CAPACITY size_t| Minimum capacity of new array|
+
 ## Member Functions
 |Name|Description|
 |---|---|
-|operator[]|Get reference to element |
+|[[(constructor)|ArrayCtor]]| Create an Array |
+|(destructor)|Destroy array|
+|[[operator[]|ArraySubscript]]|Get reference to element |
+|operator==,!=| Tests if Arrays have same elements|
 |size|Returns number of elements in array|
 |capacity|Returns number of elements memory is allocated for|
 |empty|Tests whether array has no elements|
-|reserve|Allocates more memory|
-|shrink_to_fit|Free unused memory|
+|[[reserve|ArrayReserve]]|Allocates more memory|
+|[[shrink_to_fit|ArrayShrink]]|Free unused memory|
 |clear|Remove all elements from array|
-|insert|Insert element before given index|
+|[[insert|ArrayInsert]]|Insert element before given index|
 |erase|Remove element at given index|
 |push_back|Insert element at end of array|
-|pop_back|Remove element from end of array|
+|pop_back|Removes element from end of array and returns it|
