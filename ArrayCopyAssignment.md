@@ -1,4 +1,4 @@
-#Array::operator=
+# Array::operator=
 `Array<T>& operator=(const Array<T>& other)`
 
 Copies elements from other Array. This will delete and reassign the memory used by this Array.
