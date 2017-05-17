@@ -14,7 +14,7 @@
 
 ## Template Parameters
 * **T**   Type of elements in array
-* **Iter**    InputIterator dereferencing to T. This is checked with an enable_if template parameter which causes substitution failure (`typename = typename std::enable_if<std::is_same<std::iterator_traits<Iter>::value_type, T>::value, Iter>`)
+* **Iter**    InputIterator dereferencing to T. This is checked with an enable_if template parameter which causes substitution failure if Iter does not have the correct iterator traits (`typename = typename std::enable_if<std::is_same<std::iterator_traits<Iter>::value_type, T>::value, Iter>`)
 
 ## Function Arguments
 |Name|Description|
