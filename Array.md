@@ -33,6 +33,6 @@ A templated class for dynamically allocated arrays
 |[[shrink_to_fit|ArrayShrink]]|Free unused memory|
 |clear|Remove all elements from array|
 |[[insert|ArrayInsert]]|Insert element before given index|
-|erase|Remove element at given index|
+|[[erase|ArrayErase]]|Remove element at given index|
 |push_back|Insert element at end of array|
 |[[pop_back|ArrayPop]]|Removes element from end of array and returns it|
