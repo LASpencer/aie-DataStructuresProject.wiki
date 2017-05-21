@@ -25,7 +25,7 @@ A templated class for double linked lists
 ## Member Functions
 |Name|Description|
 |---|---|
-|[[(constructor|ListCtor]]|Create a List|
+|[[(constructor)|ListCtor]]|Create a List|
 |(destructor)|Destroy List|
 |begin| Return [[iterator|ListIter]] to beginning|
 |end|Return[[iterator|ListIter]] to end|
