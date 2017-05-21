@@ -9,9 +9,8 @@ A templated class for double linked lists
 ## Member Types
 |Type name|Definition|
 |---|---|
-|iterator|[[ListIter<T>|ListIter]]
+|iterator|[[ListIter<T>|ListIter]]|
 |difference_type|std::ptrdiff_t|
-|size_type|size_t|
 |value_type|T|
 |pointer|T*|
 |reference|T&|
