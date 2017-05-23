@@ -1,6 +1,6 @@
 # List::Erase
-1. iterator erase(iterator position)
-2. iterator erase(iterator first, iterator last)
+1. `iterator erase(iterator position)`
+2. `iterator erase(iterator first, iterator last)`
 
 ---
 
