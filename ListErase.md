@@ -10,8 +10,8 @@
 ## Function Arguments
 |Name|Description|
 |---|---|
-|*position*|Position of element to erase from list|
-|*first*,*last*|Iterators defining range to erase, including _first_ but not _last_|
+|**position**|Position of element to erase from list|
+|**first**,**last**|Iterators defining range to erase, including _first_ but not _last_|
 
 ## Return Value
 Returns iterator following erased element(s). If last element erased, this will be the end iterator
