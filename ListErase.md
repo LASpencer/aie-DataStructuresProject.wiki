@@ -16,6 +16,9 @@
 ## Return Value
 Returns iterator following erased element(s). If last element erased, this will be the end iterator
 
+## Iterator Validity
+Invalidates iterators pointing to erased elements
+
 ## Exceptions
 Throws Invalid Argument if _position_, _first_ or _last_ is not an iterator over this list
 Throws Out of Range if _position_ or _first_ is end iterator, or if _last_ cannot be reached by incrementing _first_ 
