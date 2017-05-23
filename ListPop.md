@@ -6,8 +6,11 @@
 1. Removes first element of list
 2. Removes last element of list
 
-# Return Value
+## Return Value
 Returns value of removed element
 
-# Exceptions
+## Iterator Validity
+Invalidates iterators to removed element
+
+## Exceptions
 Throws Out of Range exception if list is empty
