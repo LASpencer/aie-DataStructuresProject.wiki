@@ -39,7 +39,7 @@ A templated class for double linked lists
 |[[remove|ListRemove]]|Remove element with specific value]]
 |size|Returns number of elements in list|
 |empty|Tests whether list has any elements|
-|clear|Remove all elements from list|
+|[[clear|ListClear]]|Remove all elements from list|
 
 ## See Also
 [[ListNode]]
