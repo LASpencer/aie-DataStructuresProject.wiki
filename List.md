@@ -30,8 +30,8 @@ A templated class for double linked lists
 |end|Return[[iterator|ListIter]] to end|
 |[[front|ListFrontBack]]|Returns reference to first element|
 |[[back|ListFrontBack]]|Returns reference to last element|
-|[[push_front|ListPush]]|Push element to front of list|
-|[[push_back|ListPush]]|Push element to back of list|
+|push_front|Push element to front of list|
+|push_back|Push element to back of list|
 |[[pop_front|ListPop]]|Remove element from front of list|
 |[[pop_back|ListPop]]|Remove element from back of list|
 |[[insert|ListInsert]]|Insert elements into list|
