@@ -1,4 +1,4 @@
-Stack::Peek
+# Stack::Peek
 `const T& peek(size_t pos = 0) const`
 
 Gets value of an element in the stack
