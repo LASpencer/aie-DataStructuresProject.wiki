@@ -11,7 +11,7 @@ Templated class for queues. This is implemented using a [[List]] as elements can
 
 |Name|Access|Type|Description|
 |---|---|---|---|
-|m_list|private|[[List<T>|List]]|Lest containing elements|
+|m_list|private|[[List<T>|List]]|List containing elements|
 
 ## Member Functions
 |Name|Description|
