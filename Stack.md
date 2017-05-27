@@ -1,6 +1,8 @@
 # Stack
 `template<typename T> class Stack`
 
+A template class for creating stacks. This is implemented using a [[dynamic array|Array]], as it is inexpensive to add or remove the last element of a dynamic array (unless it has to be resized). 
+
 ## Template Parameters
 * **T**    Type of the elements
 
