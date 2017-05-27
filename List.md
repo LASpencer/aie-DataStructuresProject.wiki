@@ -9,7 +9,7 @@ A templated class for double linked lists
 ## Member Types
 |Type name|Definition|
 |---|---|
-|iterator|[[ListIter\<T\>|ListIter]]|
+|iterator|[[ListIter<T>|ListIter]]|
 |difference_type|std::ptrdiff_t|
 |value_type|T|
 |pointer|T*|
@@ -18,8 +18,8 @@ A templated class for double linked lists
 ## Member Variables
 |Name|Access|Type|Description|
 |---|---|---|---|
-|m_front|private|[[ListNode\<T\>|ListNode]]|First element of list|
-|m_back|private|[[ListNode\<T\>|ListNode]]|Last element of list|
+|m_front|private|[[ListNode<T>|ListNode]]|First element of list|
+|m_back|private|[[ListNode<T>|ListNode]]|Last element of list|
 
 ## Member Functions
 |Name|Description|
