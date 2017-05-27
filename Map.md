@@ -13,6 +13,7 @@ A templated class for maps. The map is implemented with a self balancing tree. T
 
 ## Member Variables
 |Name|Access|Type|Description|
+|---|---|---|---|
 |m_root|private|TreeNode<K,V>|Root node of tree containing elements|
 
 ## Member Functions
