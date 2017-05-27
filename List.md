@@ -27,7 +27,7 @@ A templated class for double linked lists
 |[[(constructor)|ListCtor]]|Create a List|
 |(destructor)|Destroy List|
 |begin| Return [[iterator|ListIter]] to beginning|
-|end|Return[[iterator|ListIter]] to end|
+|end|Return [[iterator|ListIter]] to end|
 |[[front|ListFrontBack]]|Returns reference to first element|
 |[[back|ListFrontBack]]|Returns reference to last element|
 |push_front|Push element to front of list|
