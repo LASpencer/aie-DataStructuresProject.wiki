@@ -18,16 +18,16 @@ Bidirectional iterator for double linked list.
 ## Member Variables
 |Name|Access|Type|Description|
 |---|---|---|---|
-|m_node|private|ListNode<T>*|List node containing referenced element|
-|m_list|private|List<T>*|List containing referenced element|
+|m_node|private|ListNode<T>*|Pointer to list node containing referenced element|
+|m_list|private|List<T>*|Pointer to list containing m_node|
 
 ## Member Functions
 |Name|Description|
 |---|---|
 |(constructor)||
 |(destructor)||
-|operator=||
-|operator==, operator !=||
+|operator=|Assignment operator|
+|operator==, operator !=|ListIters are equal if m_list and m_node are equal|
 |operator*|Returns reference to element|
 |operator->|Access member of element|
 |[[operator++|ListIterIncr]]|Increment iterator|
