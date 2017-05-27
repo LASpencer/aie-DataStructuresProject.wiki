@@ -32,4 +32,6 @@ Bidirectional iterator for double linked list.
 |operator->|Access member of element|
 |[[operator++|ListIterIncr]]|Increment iterator|
 |[[operator--|ListIterDecr]]|Decrement iterator|
+|[[operator+,+=|ListIterAdd]]|Addition operator|
+|[[operator-,-=|ListIterSub]]|Subtraction operator|
 
