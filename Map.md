@@ -24,5 +24,6 @@ A templated class for maps. The map is implemented with a self balancing tree. T
 |[[insert|MapInsert]]|Insert new element into map|
 |[[erase|MapErase]]|Erase element from map|
 |[[operator[]|MapSubscript]]|Get reference to value associated with key|
+|[[at|MapAt]]|Get reference to value associate with key|
 |exists|Returns true if key exists in map|
 |isBalanced|Returns true if tree is mostly balanced|
