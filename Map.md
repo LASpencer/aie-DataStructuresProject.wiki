@@ -26,6 +26,8 @@ A templated class for maps. The map is implemented with a self balancing tree. T
 |[[erase|MapErase]]|Erase element from map|
 |[[operator[]|MapSubscript]]|Get reference to value associated with key|
 |[[at|MapAt]]|Get reference to value associate with key|
+|begin|Gets iterator to element with lowest key|
+|end|Gets end iterator|
 |exists|Returns true if key exists in map|
 |isBalanced|Returns true if tree is mostly balanced|
 |flattenMap|Returns an array containing all key-value pairs in map|
