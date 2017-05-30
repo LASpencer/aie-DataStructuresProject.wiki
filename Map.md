@@ -30,4 +30,4 @@ A templated class for maps. The map is implemented with a self balancing tree. T
 |isBalanced|Returns true if tree is mostly balanced|
 |flattenMap|Returns an array containing all key-value pairs in map|
 |size|Returns number of key-value pairs in map|
-|emptry| Returns true if map has no elements|
+|empty| Returns true if map has no elements|
