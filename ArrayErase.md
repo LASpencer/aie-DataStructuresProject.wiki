@@ -22,4 +22,4 @@ Invalidates iterators following the erased elements. Iterators to elements befor
 ## Exceptions
 1. Throws out of range exception if pos >= size of array
 2. Throws out of range exception if pos is outside the range [begin(),end()]
-3. Throws out of range exception if _first_ is outside the range [begin(),end() or _last_ is outside the range [_first_,end()+1]
+3. Throws out of range exception if _first_ is before begin(), _last_ is before _first_, or either is after end()
