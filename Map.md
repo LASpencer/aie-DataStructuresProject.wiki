@@ -1,6 +1,6 @@
 `template<typename K, typename V> class Map`
 
-A templated class for maps. The map is implemented with a self balancing tree. The tree is made up of TreeNode objects containing the key and value for each element, and pointers to its parent and child TreeNodes.
+A templated class for maps. The map is implemented with a self balancing Red-Black tree. The tree is made up of TreeNode objects containing the key and value for each element, and pointers to its parent and child TreeNodes.
 
 ## Template Parameters
 * **K** Type of key used in map
