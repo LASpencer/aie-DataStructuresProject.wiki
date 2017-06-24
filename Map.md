@@ -10,7 +10,7 @@ A templated class for maps. The map is implemented with a self balancing Red-Bla
 |Type Name|Definition|
 |---|---|
 |iterator|[[MapIter]]|
-|Node|TreeNode<K,V>|
+|Node|[[TreeNode<K,V>|TreeNode]]|
 
 ## Member Variables
 |Name|Access|Type|Description|
