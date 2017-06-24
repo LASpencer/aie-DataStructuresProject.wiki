@@ -36,4 +36,4 @@ A templated class for maps. The map is implemented with a self balancing Red-Bla
 
 ---
 ## See Also
-[[ListNode]]
+[[MapNode]]
