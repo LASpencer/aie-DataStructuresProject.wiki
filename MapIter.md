@@ -22,6 +22,7 @@ Bidirectional iterator for map
 
 ## Member Functions
 |**Name**|**Description**|
+|---|---|
 |(constructor)||
 |(destructor)||
 |operator)|Returns pair containing references to key and value in m_node |
