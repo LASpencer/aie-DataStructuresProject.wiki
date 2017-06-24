@@ -21,7 +21,7 @@ A templated class for maps. The map is implemented with a self balancing tree. T
 |Name|Description|
 |---|---|
 |[[(constructor)|MapCtor]]|Create a map|
-|[[(destructor)|MapDtor]]|Destroy the map|
+|(destructor)|Destroy the map|
 |[[insert|MapInsert]]|Insert new element into map|
 |[[erase|MapErase]]|Erase element from map|
 |[[operator[]|MapSubscript]]|Get reference to value associated with key|
