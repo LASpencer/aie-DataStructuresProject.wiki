@@ -10,10 +10,7 @@ Bidirectional iterator for double linked list.
 |Type name|Definition|
 |---|---|
 |iterator_category|std::bidirectional_iterator_tag|
-|difference_type|std::ptrdiff_t|
 |value_type|T|
-|pointer|T*|
-|reference|T&|
 
 ## Member Variables
 |Name|Access|Type|Description|
