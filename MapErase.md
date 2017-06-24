@@ -15,8 +15,8 @@ After each element is erased, the map's tree is rebalanced.
 * **pos** Iterator referencing key-value pair to erase
 * **first**,**last** Iterators defining range of key-value pairs to erase
 
-## Return Value
 ---
+## Return Value
 1. True if key-value pair erased, false if _key_ could not be found
 2. Iterator to key-value pair succeeding erased key-value pair. 
 3. Iterator to key-value pair succeeding erased key-value pairs. 
