@@ -20,6 +20,7 @@
 |---|---|
 |[[(constructor)|MapNodeCtor]]|Create a map node|
 |(destructor)|Destroys the map node and all descendants|
+|operator==|Returns true if nodes have equal keys and values|
 |destroySubtree|Destroys all descendants of this node|
 |copySubtree|Copies other node and its descendants|
 |getSibling|Returns the other child of this node's parent|
@@ -27,3 +28,7 @@
 |getSuccessor|Returns node in tree with next greatest key|
 |getSubtreeMin|Returns node with lowest key among this and its descendants|
 |getSubtreeMax|Returns node with greatest key among this and its descendants|
+|flattenSubtree|Creates array containing copies of this node and all descendants|
+|blackNodestoLeaf|Returns number of black nodes between this and null leaves, or 0 if unbalanced|
+|adjacentRedNodes|Tests if any red descendants have a red parent|
+|subtreeSize|Returns total number of node in subtree with this node as root|
