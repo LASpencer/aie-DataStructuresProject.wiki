@@ -8,6 +8,8 @@
 2. Erases key-value pair referenced by iterator _pos_ and returns iterator to succeeding key-value pair
 3. Erases key-value pairs in range [_first_,_last_] and returns iterator to succeeding key-value pair
 
+After each element is erased, the map's tree is rebalanced.
+
 ## Function Arguments
 * **key** Key of key-value pair to erase
 * **pos** Iterator referencing key-value pair to erase
@@ -23,4 +25,6 @@
 Invalidates iterators to any erased elements. Other iterators remain valid.
 
 ## Exceptions
----
+* (2) and (3) throw invalid argument exceptions if _pos_, _first_, or _last_ are not iterators of this map.
+* (3) throws invalid argument exception if _last_ cannot be reached by incrementing _first_
+* (2) throws out of range exception if _pos_ is end iterator. 
