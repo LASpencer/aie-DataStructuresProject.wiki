@@ -2,7 +2,7 @@
 1. `V& at(const K& key)`
 2. `const V& at(const K& key) const`
 ---
-Returns reference to value associated with _key_. Unlike [[MapSubscript|operator[]]] if the key is not found, an exception is thrown rather than inserting a new pair.
+Returns reference to value associated with _key_. Unlike [[operator[]|MapSubscript]] if the key is not found, an exception is thrown rather than inserting a new pair.
 
 ## Template Parameters
 * **K** Type of key used in map
