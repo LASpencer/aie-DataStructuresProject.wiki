@@ -18,7 +18,7 @@
 ## Function Arguments
 |Name|Description|
 |---|---|
-|**list**|An initializer list containing key-value pairs|
+|**list**|An initializer list containing key-value pairs. If a key appears in more than one pair, only the first pair with that key will be included in the map|
 |**other**|Map to copy or move|
 
 ## Exceptions
