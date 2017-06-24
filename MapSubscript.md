@@ -2,7 +2,7 @@
 1. `V& operator[](const K& key)`
 2. `const V& operator[](const K& key) const`
 ---
-1. Returns reference to value associated with _key_. If _key_ does not exist in the map, it will be inserted.
+1. Returns reference to value associated with _key_. Unlike [[at|MapAt]] if _key_ does not exist in the map, it will be inserted.
 2. Returns const reference to value associated with _key_.
 ---
 ## Template Parameters
