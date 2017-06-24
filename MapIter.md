@@ -30,5 +30,3 @@ Bidirectional iterator for map
 |operator==, operator!=|MapIters are equal if both iterators belong to same map and refer to same node|
 |[[operator++|MapIterIncr]]|Increment iterator|
 |[[operator--|MapIterDecr]]|Decrement iterator|
-|[[operator+,+=|MapIterAdd]]|Addition iterator|
-|[[operator-,-=|MapIterSub]]|Subtraction iterator|
