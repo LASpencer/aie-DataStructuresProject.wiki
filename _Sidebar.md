@@ -4,3 +4,4 @@
 * * [[List]]
 * * [[Map]]
 * * [[Queue]]
+* * [[Stack]]
