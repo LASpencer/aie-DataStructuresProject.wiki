@@ -4,7 +4,7 @@
 ---
 1. Returns reference to value associated with _key_. If _key_ does not exist in the map, it will be inserted.
 2. Returns const reference to value associated with _key_.
-
+---
 ## Template Parameters
 * **K** Type of key used in map
 * **V** Type of value contained in map
@@ -13,7 +13,6 @@
 **key** Key associated with value required
 
 ## Return Value
----
 1. Reference to value associated with _key_
 2. Const reference to value associated with _key_
 
