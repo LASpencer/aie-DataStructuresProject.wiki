@@ -12,7 +12,3 @@ A node containing an element in a [[List]].
 | **value** | public | T | Value stored in node|
 | **m_previous** | private | ListNode<T>*| Pointer to previous node, or null if this is first|
 | **m_next** | private | ListNode<T>*| Pointer to next node, or null if this is last|
-
-## Member Functions
-|Name|Description|
-|---|---|
