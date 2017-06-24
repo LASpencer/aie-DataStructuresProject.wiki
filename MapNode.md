@@ -18,7 +18,7 @@
 ## Member Functions
 |**Name**|**Description**|
 |---|---|
-|[[(constructor)|MapNodeCtor]]|Create a map node|
+|(constructor)|Create a map node|
 |(destructor)|Destroys the map node and all descendants|
 |operator==|Returns true if nodes have equal keys and values|
 |destroySubtree|Destroys all descendants of this node|
