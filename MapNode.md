@@ -18,6 +18,12 @@
 ## Member Functions
 |**Name**|**Description**|
 |---|---|
-|[[(constructor))|MapNodeCtor]]|Create a map node|
+|[[(constructor)|MapNodeCtor]]|Create a map node|
 |(destructor)|Destroys the map node and all descendants|
-|||
+|destroySubtree|Destroys all descendants of this node|
+|copySubtree|Copies other node and its descendants|
+|getSibling|Returns the other child of this node's parent|
+|getPredecessor|Returns node in tree with next lowest key|
+|getSuccessor|Returns node in tree with next greatest key|
+|getSubtreeMin|Returns node with lowest key among this and its descendants|
+|getSubtreeMax|Returns node with greatest key among this and its descendants|
