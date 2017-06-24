@@ -10,6 +10,9 @@
 
 After each element is erased, the map's tree is rebalanced.
 
+## Template Parameters
+* **K** Type of key used in map
+
 ## Function Arguments
 * **key** Key of key-value pair to erase
 * **pos** Iterator referencing key-value pair to erase
